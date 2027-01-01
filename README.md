@@ -4,6 +4,15 @@ This is a directory of extensions for <https://github.com/oobabooga/text-generat
 
 If you create your own extension, you are welcome to submit it to this list in a PR.
 
+## FunASR STT
+
+Dictate chat messages locally with SenseVoiceSmall on CPU or CUDA. Supports
+Mandarin, Cantonese, English, Japanese, and Korean. Speech is appended to
+your draft. Optional auto-submit only sends when the input is empty and
+there are no attachments.
+
+<https://github.com/zhifu-gao/funasr_stt>
+
 
 
 ## context-progress-bar-text-generation-webui
