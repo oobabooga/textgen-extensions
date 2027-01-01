@@ -111,6 +111,13 @@ Realistic TTS, close to 11-Labs quality but locally run, using a faster and bett
 
 <https://github.com/SicariusSicariiStuff/Diffusion_TTS>
 
+## Chatterbox_TTS
+
+Top-quality TTS with plenty of model options: Nano, Turbo, & Multilingual. Supports vocal SFX.
+Extension supports the above models on CPU and CUDA. Converts Emoji to Vocal SFX. User-Friendly.
+
+<https://github.com/SuperMegaMan97/Obaabooga-Chatterbox>
+
 ## SKDV's ComfyUI Image Generation
 
 <p align="center">
