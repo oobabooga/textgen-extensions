@@ -6,11 +6,12 @@ If you create your own extension, you are welcome to submit it to this list in a
 
 ## FunASR STT
 
-Enter chat messages with a microphone using the local SenseVoiceSmall model.
-Supports Mandarin, Cantonese, English, Japanese, and Korean, with automatic
-CPU/CUDA selection and optional auto-submit.
+Dictate chat messages locally with SenseVoiceSmall on CPU or CUDA. Supports
+Mandarin, Cantonese, English, Japanese, and Korean. Speech is appended to
+your draft. Optional auto-submit only sends when the input is empty and
+there are no attachments.
 
-<https://github.com/LauraGPT/funasr_stt>
+<https://github.com/zhifu-gao/funasr_stt>
 
 
 
